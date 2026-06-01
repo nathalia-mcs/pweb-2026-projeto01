@@ -4,7 +4,16 @@ def index(request):
     return render(request, 'app/index.html')
 
 def visao(request):
-    return render(request, 'app/visao.html')
+    lista_historico = [
+        {"Produtora": "Skydance Animation"},
+        {"Lançamento": "1 de maio de 2026(mundial)"},
+        {"Gêneros": "Animação, Infantil, Aventura, Comédia"},
+        {"Diretor": "Nathan Greno"},
+    ]
+    context = {
+        "historico": lista_historico,
+    }
+    return render(request, 'app/visao.html', context)
 
 def elenco(request):
     lista_elenco = [
@@ -22,4 +31,12 @@ def elenco(request):
     return render(request, 'app/elenco.html', context)
 
 def sobre(request):
-    return render(request, 'app/sobre.html')
+    lista_sobre = [
+        {"objetivo":"Apresentar informações, curiosidades e detalhes sobre o filme Como Mágica, proporcionando uma experiência interativa e informativa para os fãs da obra."},
+        {"Desenvolvedora": "Nathalia Cordeiro, Acadêmica em InfoWeb"},
+        {"Tecnologias":"HTML5, CSS3, JS, BOODSTRAP, DJANGO"},
+    ]
+    context = {
+        "sobre": lista_sobre,
+    }
+    return render(request, 'app/sobre.html', context)
