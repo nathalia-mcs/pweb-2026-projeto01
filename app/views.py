@@ -17,12 +17,12 @@ def visao(request):
 
 def elenco(request):
     lista_elenco = [
-        {"nome": "Juno Temple", "idade": 36, "Profissão": "Atriz inglesa", "Personagem": "Ivy"},
-        {"nome": "Tracy Morgan", "idade": 57, "Profissão": "Ator e comediante", "Personagem": "Boogle"},
-        {"nome": "Michael B. Jordan", "idade": 39, "Profissão": "Ator norte-americano", "Personagem": "Ollie"},
-        {"nome": "Ambika Mod", "idade": 30, "Profissão": "Atriz e comediante", "Personagem": "Violet"},
-        {"nome": "Cedric the Entertainer", "idade": 62, "Profissão": "Ator e comediante", "Personagem": "Caloo"},
-        {"nome": "Justina Machado", "idade": 53, "Profissão": "Atriz americana", "Personagem": "Calli"},
+        {"nome": "Juno Temple", "idade": 36, "profissao": "Atriz inglesa", "personagem": "Ivy", "imagem": "../static/app/assets/img/team/junoElenco.webp"},
+        {"nome": "Tracy Morgan", "idade": 57, "profissao": "Ator e comediante", "personagem": "Boogle", "imagem": "../static/app/assets/img/team/tracy.jpg"},
+        {"nome": "Michael B. Jordan", "idade": 39, "profissao": "Ator norte-americano", "personagem": "Ollie", "imagem": "../static/app/assets/img/team/michael.webp"},
+        {"nome": "Ambika Mod", "idade": 30, "profissao": "Atriz e comediante", "personagem": "Violet", "imagem": "../static/app/assets/img/team/ambika.jpg"},
+        {"nome": "Cedric the Entertainer", "idade": 62, "profissao": "Ator e comediante", "Personagem": "Caloo", "imagem": "../static/app/assets/img/team/cedric.webp"},
+        {"nome": "Justina Machado", "idade": 53, "profissao": "Atriz americana", "personagem": "Calli", "imagem": "../static/app/assets/img/team/justina.jpg"},
     ]
 
     context = {
